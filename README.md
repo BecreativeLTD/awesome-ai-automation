@@ -59,6 +59,7 @@ Each entry links to its authors' repository and carries one line of practical op
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Official SDK to build MCP servers and clients in Python. A small server takes minutes.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Gives an agent a real browser through accessibility snapshots instead of screenshots. Reliable for form and page automation.
 - [Awesome MCP servers](https://github.com/punkpeye/awesome-mcp-servers) - The broadest directory of community MCP servers. Check maintenance and permissions before connecting one to real data.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) - MIT-licensed MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling and AI-readiness checks. Pick it when an agent should audit a site's SEO or report on search performance.
 
 ## Agent frameworks
 
