@@ -35,6 +35,7 @@ Each entry links to its authors' repository and carries one line of practical op
 - [Windmill](https://github.com/windmill-labs/windmill) - Code-first scripts, flows and internal apps on a fast self-hosted engine. Pick it when your team prefers TypeScript or Python over drag and drop.
 - [Huginn](https://github.com/huginn/huginn) - The original self-hosted "agents that watch and act". Still excellent for monitoring sites, feeds and APIs on a schedule.
 - [Kestra](https://github.com/kestra-io/kestra) - Declarative YAML orchestration across data and business workflows. Strong when automations must sit next to data pipelines.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop workspace that coordinates specialist agents and scheduled tasks. Use it when workflows start with local project files and end with a reviewable report or code change.
 
 ## n8n resources
 
