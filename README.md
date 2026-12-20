@@ -130,3 +130,7 @@ Suggestions are welcome. Open an issue or a pull request with the repository lin
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the curators have waived all copyright to this list. Each listed project keeps its own license and belongs to its authors.
+
+---
+
+<sub>Built by **Becreative LTD** · [Portfolio](https://becreativeltd.github.io) · [All projects](https://github.com/BecreativeLTD) · [PURIST](https://www.purist.online)</sub>
