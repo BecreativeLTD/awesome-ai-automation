@@ -102,6 +102,7 @@ Each entry links to its authors' repository and carries one line of practical op
 - [Langfuse](https://github.com/langfuse/langfuse) - Tracing, evaluations and prompt management for LLM apps. You cannot improve an agent you cannot observe.
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Test prompts, agents and RAG with assertions, plus red-teaming. Put it in CI before shipping prompt changes.
 - [E2B](https://github.com/e2b-dev/E2B) - Secure cloud sandboxes for agents that run code. The safe way to let an agent execute what it writes.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares measured steps across n8n missions. Use it to locate which observation changed between two workflow runs.
 
 ## Data backends for automations
 
