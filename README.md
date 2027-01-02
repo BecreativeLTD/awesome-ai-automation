@@ -59,6 +59,7 @@ Each entry links to its authors' repository and carries one line of practical op
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Official SDK to build MCP servers and clients in Python. A small server takes minutes.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Gives an agent a real browser through accessibility snapshots instead of screenshots. Reliable for form and page automation.
 - [Awesome MCP servers](https://github.com/punkpeye/awesome-mcp-servers) - The broadest directory of community MCP servers. Check maintenance and permissions before connecting one to real data.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - MIT-licensed MCP server that turns long videos into branded, captioned vertical shorts, with AI picking the moments. Pick it when you want short vertical clips from long recordings without opening an editor.
 
 ## Agent frameworks
 
